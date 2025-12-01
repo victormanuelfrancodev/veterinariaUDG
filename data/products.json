@@ -1,0 +1,102 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Pulsera Antiparasitaria",
+      "category": "accesorio",
+      "price": 299,
+      "image": "https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=400&h=400&fit=crop",
+      "description": "Pulsera antiparasitaria para perros, protección de hasta 8 meses"
+    },
+    {
+      "id": 2,
+      "name": "Comedero Doble Antideslizante",
+      "category": "accesorio",
+      "price": 450,
+      "image": "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400&h=400&fit=crop",
+      "description": "Comedero doble de acero inoxidable con base antideslizante"
+    },
+    {
+      "id": 3,
+      "name": "Croquetas Premium Cachorro",
+      "category": "alimento",
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=400&h=400&fit=crop",
+      "description": "Alimento balanceado para cachorros de 1 a 12 meses, 5kg"
+    },
+    {
+      "id": 4,
+      "name": "Croquetas Premium Adulto",
+      "category": "alimento",
+      "price": 580,
+      "image": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=400&h=400&fit=crop",
+      "description": "Alimento balanceado para perros adultos, 5kg"
+    },
+    {
+      "id": 5,
+      "name": "Collar Reflectante LED",
+      "category": "accesorio",
+      "price": 350,
+      "image": "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&h=400&fit=crop",
+      "description": "Collar con luz LED recargable para paseos nocturnos"
+    },
+    {
+      "id": 6,
+      "name": "Comedero Elevado Ajustable",
+      "category": "accesorio",
+      "price": 750,
+      "image": "https://images.unsplash.com/photo-1544568104-5b7eb8189dd4?w=400&h=400&fit=crop",
+      "description": "Comedero elevado con altura ajustable, ideal para perros grandes"
+    },
+    {
+      "id": 7,
+      "name": "Croquetas Senior +7 años",
+      "category": "alimento",
+      "price": 620,
+      "image": "https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?w=400&h=400&fit=crop",
+      "description": "Alimento especializado para perros senior, 5kg"
+    },
+    {
+      "id": 8,
+      "name": "Arnés Deportivo",
+      "category": "accesorio",
+      "price": 480,
+      "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&h=400&fit=crop",
+      "description": "Arnés acolchado para actividades deportivas"
+    }
+  ],
+  "services": [
+    {
+      "id": 101,
+      "name": "Corte de Cabello Básico",
+      "category": "servicio",
+      "price": 350,
+      "image": "https://images.unsplash.com/photo-1616749689667-dd978a6f3e7f?w=400&h=400&fit=crop",
+      "description": "Corte básico, baño y secado para perros pequeños"
+    },
+    {
+      "id": 102,
+      "name": "Corte de Cabello Premium",
+      "category": "servicio",
+      "price": 550,
+      "image": "https://images.unsplash.com/photo-1616749689667-dd978a6f3e7f?w=400&h=400&fit=crop",
+      "description": "Corte estilizado, baño, secado y limpieza de oídos"
+    },
+    {
+      "id": 103,
+      "name": "Spa Completo",
+      "category": "servicio",
+      "price": 800,
+      "image": "https://images.unsplash.com/photo-1544568100-847a948585b9?w=400&h=400&fit=crop",
+      "description": "Tratamiento completo: baño, corte, masaje y aromaterapia"
+    },
+    {
+      "id": 104,
+      "name": "Corte de Uñas",
+      "category": "servicio",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&h=400&fit=crop",
+      "description": "Corte y limado de uñas profesional"
+    }
+  ]
+}
